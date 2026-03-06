@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    border: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh; 
+}
+.pai{
+    height: 100%;
+    background-color: chocolate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+/* justify-content -> Alinha os items horizontalmente */
+/* gap: Pode dar espaço quando usar justify-content e align-items ou não */
+/* vh = viewheight */
+}
+/* Seletor de descendentes */
+.pai div{
+    height: 50px;
+    width: 50px;
+    border: 1px solid;
+    color: white;
+    font-size: 48px;
+    display: inline;
+    padding: 100px;
+}
